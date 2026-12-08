@@ -21,7 +21,7 @@
   "dependencies": {
     "@ai-sdk/openai": "4.0.129",
     "@ai-sdk/react": "4.0.195",
-    "@aws-sdk/client-s3": "3.1184.0",
+    "@aws-sdk/client-s3": "3.1185.0",
     "@dnd-kit/core": "6.3.1",
     "@dnd-kit/utilities": "3.2.2",
     "@prisma/adapter-pg": "7.10.1",
